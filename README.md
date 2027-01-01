@@ -263,6 +263,3 @@ link, a license label/scope, a qualitative maturity indicator and a Linux suppor
 4. Submit an upstream-supported correction with links or add a tool following [CONTRIBUTING.md](CONTRIBUTING.md).
 
 The snapshot was assembled using official project sources and selected upstream checks. It is not a complete live per-entry license or security audit.
-
----
-*Maintained by **Yakhrevan Sriramkumar** (**LYRA Technologies**) • Brand System: [LYRA-Brand-System](https://github.com/Yakhrevan/LYRA-Brand-System)*
