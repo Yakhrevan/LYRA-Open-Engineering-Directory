@@ -129,6 +129,8 @@ def render_readme(rows: list[dict[str, str]]) -> str:
         "3. Edit `catalog/tools.tsv`, then run `python3 scripts/build.py`. Do not manually change generated README, JSON or HTML.",
         "4. Submit an upstream-supported correction with links or add a tool following [CONTRIBUTING.md](CONTRIBUTING.md).", "",
         "The snapshot was assembled using official project sources and selected upstream checks. It is not a complete live per-entry license or security audit.", "",
+        "---",
+        "*Maintained by **Yakhrevan Sriramkumar** (**LYRA Technologies**) • Brand System: [LYRA-Brand-System](https://github.com/Yakhrevan/LYRA-Brand-System)*", "",
     ])
     return "\n".join(lines)
 
